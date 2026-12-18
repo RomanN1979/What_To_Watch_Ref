@@ -1,4 +1,5 @@
 # opinions_app/views.py
+#  view-функции
 
 from random import randrange
 

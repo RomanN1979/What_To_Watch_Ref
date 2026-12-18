@@ -1,4 +1,5 @@
 # opinions_app/error_handles.py
+# Обработчики ошибок
 
 from flask import render_template
 from . import app

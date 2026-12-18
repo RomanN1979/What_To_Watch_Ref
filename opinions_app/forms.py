@@ -1,4 +1,5 @@
 # opinions_app/forms.py
+# Классы форм
 
 from flask_wtf import FlaskForm
 from wtforms import StringField, SubmitField, TextAreaField, URLField

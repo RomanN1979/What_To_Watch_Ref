@@ -1,4 +1,6 @@
 # opinions_app/cli_commands.py
+# Функции пользовательских команд
+
 import csv
 import click
 from . import app

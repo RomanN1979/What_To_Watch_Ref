@@ -1,5 +1,5 @@
 # opinions_app/__init__.py
-
+# Конструктор пакета
 
 from flask import Flask
 from flask_migrate import Migrate
