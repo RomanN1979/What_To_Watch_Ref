@@ -10,8 +10,8 @@ git clone
 cd what_to_watch
 ```
 
-Cоздать и активировать виртуальное окружение:
-Для для Linux и macOS
+Cоздать и активировать виртуальное окружение Для для Linux и macOS
+
 ```
 python3 -m venv venv
 ```
@@ -19,10 +19,13 @@ python3 -m venv venv
 ```
 source venv/bin/activate
 ```
-для пользователей Windows
-```
+
+для пользователей Windows:
+
 ```
 python -m venv venv
+```
+
 ```
 source env/Scripts/activate
 ```
