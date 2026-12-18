@@ -1,5 +1,6 @@
 # opinions_app/__init__.py
 
+
 from flask import Flask
 from flask_migrate import Migrate
 from .models import db
@@ -14,6 +15,6 @@ db.init_app(app)
 migrate = Migrate(app, db)
 
 
-from . import views           # noqa: E402, F401
-from . import error_handlers  # noqa: E402, F401
-from . import cli_commands    # noqa: E402, F401
+from . import cli_commands
+from . import error_handlers
+from . import views
