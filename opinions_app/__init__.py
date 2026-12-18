@@ -14,7 +14,6 @@ app.config['SECRET_KEY'] = config.SECRET_KEY
 db.init_app(app)
 migrate = Migrate(app, db)
 
-
 from . import cli_commands
 from . import error_handlers
 from . import views
